@@ -106,12 +106,17 @@ Imperial/english units can be requested by adding `InImperialUnits()` or `InEngl
 
 ## Running Unit Tests and Code coverage
 
-In order to run unit tests you need to include your apykey and your PWS station id in .env file and set in the root directory.
+In order to run unit tests you need to include your apykey and your PWS station id in a .env file in the root directory.
+Copy the provided `.env.sample` to `.env` and fill in your values:
+```bash
+cp .env.sample .env
+```
 ```bash
 NODE_ENV=test
-WU_APY_KEY=B5792DB9271ED8697F671F8FBBE49E43
+WU_APY_KEY=YOUR_API_KEY_HERE
 WU_STATION_ID=YOUR_STATION_ID_HERE
 ```
+Never commit or publish your `.env` file: it contains your personal API key.
 
 Then simply run test this command: ```npm run test```
 
